@@ -19,9 +19,9 @@ public class DatosHojaVida {
     private String perfil = "Programador con sólida experiencia en desarrollo de aplicaciones utilizando lenguajes como Python, Java y JavaScript, enfocado en crear soluciones robustas y escalables. Comprometido con la calidad del código, el trabajo en equipo y la mejora continua mediante metodologías ágiles y aprendizaje constante. Apasionado por optimizar procesos tecnológicos, resolver problemas complejos y aportar valor a los proyectos en los que participa.";
     private String experiencia = "2024-2025\n[DESARROLLADOR DE FRONTEND] - [BANCOLOMBIA]\n[BOGOTÁ]";
     //---------------------------------------------------------------------
-    private String educacion = "2020-2025\n[Carrera] - [Universidad]\n[Ciudad]";
-    private String[] areasInteres = {"Estructura de Datos", "Algoritmos", "Ingeniería de Software"};
-    private String proyectos = "• [Nombre del proyecto] - [Breve descripción]";
+    private String educacion = "2024-2029\n[Ingenieria Informatica] - [Colegio Mayor del Cauca]\n[Popayán-Cauca]";
+    private String[] areasInteres = {"Ciberseguridad", "Algoritmos", "Ingeniería de Software"};
+    private String proyectos = "• [BREVE] - [Durante el desarrollo del proyecto, logré implementar una aplicación móvil que integró inteligencia artificial para ofrecer recomendaciones personalizadas de productos financieros, monitorización en tiempo real de transacciones y alertas de seguridad avanzadas. Todas las funcionalidades fueron desarrolladas siguiendo metodologías ágiles, asegurando entregas constantes y de alta calidad]";
     // =================================================
 
     public String getNombre() { return nombre; }
