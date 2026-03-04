@@ -12,11 +12,13 @@ public class DatosHojaVida {
     private String telefono = "+57 313 454 2602";
     private String email = "w.ruiz@unimayor.edu.co";
     private String github = "github.com/tu-usuario";
-    private String[] habilidadesTecnicas = {"Java", "Git y GitHub", "Programación", "Estructura de Datos"};
-    private String[] habilidadesBlandas = {"Trabajo en equipo", "Comunicación", "Resolución de problemas"};
+    //-------------------------------------------------------
+    private String[] habilidadesTecnicas = {"Java", "dominio de lenguaje de programacion", "Control de versiones", "estructura de datos"};
+    private String[] habilidadesBlandas = {"Trabajo en equipo", "Comunicación", "Resolución de problemas", "autogestion", "curiosidad y aprendizaje continuo"};
     private String idiomas = "Español - Nativo\nEnglish - Básico (B2)";
-    private String perfil = "Escribe aquí 2-3 oraciones sobre ti, tus intereses y objetivos profesionales.";
-    private String experiencia = "2024-2025\n[Cargo] - [Empresa]\n[Ciudad]";
+    private String perfil = "Programador con sólida experiencia en desarrollo de aplicaciones utilizando lenguajes como Python, Java y JavaScript, enfocado en crear soluciones robustas y escalables. Comprometido con la calidad del código, el trabajo en equipo y la mejora continua mediante metodologías ágiles y aprendizaje constante. Apasionado por optimizar procesos tecnológicos, resolver problemas complejos y aportar valor a los proyectos en los que participa.";
+    private String experiencia = "2024-2025\n[DESARROLLADOR DE FRONTEND] - [BANCOLOMBIA]\n[BOGOTÁ]";
+    //---------------------------------------------------------------------
     private String educacion = "2020-2025\n[Carrera] - [Universidad]\n[Ciudad]";
     private String[] areasInteres = {"Estructura de Datos", "Algoritmos", "Ingeniería de Software"};
     private String proyectos = "• [Nombre del proyecto] - [Breve descripción]";
